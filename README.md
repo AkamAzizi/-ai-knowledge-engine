@@ -1,6 +1,6 @@
 <div align="center">
 
-# AI Knowledge Engine
+# Knowledge Compiler
 
 ### A self-compounding knowledge base maintained by LLM agents
 
